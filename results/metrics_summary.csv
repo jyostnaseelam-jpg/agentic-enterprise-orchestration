@@ -1,0 +1,20 @@
+=== Headline comparison (policy_rule_coverage=0.6) ===
+metric,value
+agentic_escalation_rate,0.09713
+agentic_failure_rate,0.00894
+agentic_avg_replanning_attempts,1.7965496201250972
+negotiation_auto_resolution_rate,0.7704809642142793
+baseline_escalation_rate,0.47245
+baseline_failure_rate,0.0
+n_cases,5000
+policy_rule_coverage,0.6
+n_seeds,20
+
+=== Policy-rule growth experiment ===
+policy_rule_coverage,negotiation_auto_resolution_rate,agentic_escalation_rate,agentic_failure_rate
+0.0,0.4274954544221292,0.19557,0.00392
+0.2,0.5409817647703261,0.16294999999999998,0.0055
+0.4,0.6532964594270683,0.13078,0.00716
+0.6,0.7704809642142793,0.09713,0.00894
+0.8,0.8825234200661924,0.06498000000000001,0.01068
+1.0,1.0,0.03142,0.012329999999999999
